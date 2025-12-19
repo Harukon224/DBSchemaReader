@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PackageId>HK224.DBSchemaReader</PackageId>
+    <Version>0.1.1</Version>
+    <Authors>Harukon224</Authors>
+  </PropertyGroup>
+
+</Project>
